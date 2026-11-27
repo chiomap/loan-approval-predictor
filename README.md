@@ -3,6 +3,7 @@
 This app predicts if a loan will be approved or not.
 
 You enter details like income, loan amount, and credit history, and the app tells you if the loan will likely be **Approved** or **Not Approved**.
+**Try it live here:** https://loan-approval-predictor-eswjnkezxcmrgtmhyktah6.streamlit.app/
 
 ## How I Built The Model (Step by Step)
 
