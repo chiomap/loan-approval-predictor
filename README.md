@@ -7,7 +7,7 @@ You enter details like income, loan amount, and credit history, and the app tell
 
 ## How I Built The Model (Step by Step)
 
-This is how the model was developed, from data to prediction:
+This is how the model was developed, from data to prediction
 
 ### Step 1: Get the Data
 I used a loan dataset that has past loan applications.
